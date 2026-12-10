@@ -23,4 +23,4 @@ Op je telefoon: open die link en kies *Toevoegen aan beginscherm*. Daarna werkt 
 
 ## Een update plaatsen
 
-Vervang `index.html` en verhoog het versienummer, bijvoorbeeld van `2026-12-10c` naar `2026-12-10c`. Dat staat in `sw.js` (bovenaan, twee keer) en in `index.html` (zoek op `APP_VERSIE`). Geïnstalleerde apps halen de nieuwe versie op zodra ze online worden geopend. Onder **Bestanden** zie je onderaan welke versie je hebt.
+Vervang `index.html` en verhoog het versienummer, bijvoorbeeld van `2026-12-10e` naar `2026-12-11a`. Dat staat in `sw.js` (bovenaan, twee keer) en in `index.html` (zoek op `APP_VERSIE`). Geïnstalleerde apps halen de nieuwe versie op zodra ze online worden geopend. Onder **Bestanden** zie je onderaan welke versie je hebt.
