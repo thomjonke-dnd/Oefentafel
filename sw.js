@@ -1,5 +1,5 @@
-// Oefentafel service worker, versie 2026-12-16j
-const CACHE = 'oefentafel-2026-12-16j';
+// Oefentafel service worker, versie 2026-12-16k
+const CACHE = 'oefentafel-2026-12-16k';
 const BESTANDEN = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
